@@ -1,0 +1,739 @@
+{
+ "voice": "bm_george",
+ "speed": 1.0,
+ "beats": [
+  {
+   "id": "C0",
+   "name": "Same Field, Three Times",
+   "chip": "PANIPAT · 1526 · 1556 · 1761",
+   "start": 0.12,
+   "end": 18.876
+  },
+  {
+   "id": "B1",
+   "name": "1526 · 1556 · The Field",
+   "chip": "PANIPAT · 1526 · 1556 · THE FIELD",
+   "start": 19.426,
+   "end": 78.056
+  },
+  {
+   "id": "B2",
+   "name": "Why Panipat?",
+   "chip": "PANIPAT, HARYANA · WHY HERE?",
+   "start": 78.606,
+   "end": 135.016
+  },
+  {
+   "id": "B3",
+   "name": "The Afghan",
+   "chip": "KANDAHAR · 1747–1752",
+   "start": 135.566,
+   "end": 194.508
+  },
+  {
+   "id": "B4",
+   "name": "Delhi Again",
+   "chip": "DELHI · 1757",
+   "start": 195.058,
+   "end": 235.735
+  },
+  {
+   "id": "B5",
+   "name": "Saffron in Punjab",
+   "chip": "LAHORE, PUNJAB · 1757–1758",
+   "start": 236.285,
+   "end": 283.634
+  },
+  {
+   "id": "B6",
+   "name": "Choosing Sides",
+   "chip": "NORTH INDIA · 1760",
+   "start": 284.184,
+   "end": 337.306
+  },
+  {
+   "id": "B7",
+   "name": "Panipat, 1761",
+   "chip": "PANIPAT · 14 JANUARY 1761",
+   "start": 337.856,
+   "end": 374.177
+  },
+  {
+   "id": "B8",
+   "name": "After",
+   "chip": "PUNE · DELHI · 1761–1771",
+   "start": 374.727,
+   "end": 416.347
+  },
+  {
+   "id": "B9",
+   "name": "Who Really Won?",
+   "chip": "PANIPAT → BENGAL · 1761",
+   "start": 416.897,
+   "end": 463.087
+  }
+ ],
+ "lines": [
+  {
+   "id": "C0_00",
+   "beat": "C0",
+   "text": "Three times in 235 years, the fate of India was decided on the same flat field, less than a hundred kilometres north of Delhi.",
+   "tts": "Three times in two hundred and thirty-five years, the fate of India was decided on the same flat field, less than a hundred kilometres north of Delhi.",
+   "start": 0.12,
+   "dur": 10.382,
+   "star": false,
+   "file": "C0_00.wav"
+  },
+  {
+   "id": "C0_01",
+   "beat": "C0",
+   "text": "The third time, in 1761, it stopped the Marathas from inheriting an empire.",
+   "tts": "The third time, in seventeen 61, it stopped the Ma-raa-thas from inheriting an empire.",
+   "start": 10.652,
+   "dur": 6.156,
+   "star": false,
+   "file": "C0_01.wav"
+  },
+  {
+   "id": "C0_02",
+   "beat": "C0",
+   "text": "Why there — and why then?",
+   "tts": "Why there , and why then?",
+   "start": 16.958,
+   "dur": 1.767,
+   "star": false,
+   "file": "C0_02.wav"
+  },
+  {
+   "id": "B1_00",
+   "beat": "B1",
+   "text": "The field is Panipat, a dusty plain in today's Haryana, on the old road from Kabul to Delhi.",
+   "tts": "The field is Panipat, a dusty plain in today's Haryana, on the old road from Kaa-bull to Delhi.",
+   "start": 19.426,
+   "dur": 6.776,
+   "star": false,
+   "file": "B1_00.wav"
+  },
+  {
+   "id": "B1_01",
+   "beat": "B1",
+   "text": "In April 1526, a prince from Central Asia named Babur rode down through the mountains with a smaller army, a few cannons, and a plan.",
+   "tts": "In April fifteen twenty-six, a prince from Central Asia named Baa-burr rode down through the mountains with a smaller army, a few cannons, and a plan.",
+   "start": 26.522,
+   "dur": 9.853,
+   "star": false,
+   "file": "B1_01.wav"
+  },
+  {
+   "id": "B1_02",
+   "beat": "B1",
+   "text": "Waiting for him was Ibrahim Lodi, the Sultan of Delhi, with far more men and a line of war elephants.",
+   "tts": "Waiting for him was Ibrahim Lodi, the Sultan of Delhi, with far more men and a line of war elephants.",
+   "start": 36.695,
+   "dur": 6.582,
+   "star": false,
+   "file": "B1_02.wav"
+  },
+  {
+   "id": "B1_03",
+   "beat": "B1",
+   "text": "But Babur's guns panicked the elephants. By evening, the Sultan was dead, and a new dynasty, the Mughals, held Delhi.",
+   "tts": "But Baa-burr's guns panicked the elephants. By evening, the Sultan was dead, and a new dynasty, the Moo-guls, held Delhi.",
+   "start": 43.597,
+   "dur": 7.834,
+   "star": false,
+   "file": "B1_03.wav"
+  },
+  {
+   "id": "B1_04",
+   "beat": "B1",
+   "text": "Thirty years later, the same plain decided whether that dynasty would survive.",
+   "tts": "Thirty years later, the same plain decided whether that dynasty would survive.",
+   "start": 51.751,
+   "dur": 5.324,
+   "star": false,
+   "file": "B1_04.wav"
+  },
+  {
+   "id": "B1_05",
+   "beat": "B1",
+   "text": "Babur's grandson Akbar was only a teenager, and his guardian, Bairam Khan, faced Hemu, a general who had taken Delhi for himself.",
+   "tts": "Baa-burr's grandson Akbar was only a teenager, and his guardian, Bairam Khan, faced Hay-moo, a general who had taken Delhi for himself.",
+   "start": 57.395,
+   "dur": 9.201,
+   "star": false,
+   "file": "B1_05.wav"
+  },
+  {
+   "id": "B1_06",
+   "beat": "B1",
+   "text": "Hemu rode into battle on a war elephant, and he was winning, until a chance arrow struck him and his army broke.",
+   "tts": "Hay-moo rode into battle on a war elephant, and he was winning, until a chance arrow struck him and his army broke.",
+   "start": 66.916,
+   "dur": 7.544,
+   "star": false,
+   "file": "B1_06.wav"
+  },
+  {
+   "id": "B1_07",
+   "beat": "B1",
+   "text": "Two battles, two turning points, one field.",
+   "tts": "Two battles, two turning points, one field.",
+   "start": 74.781,
+   "dur": 2.955,
+   "star": false,
+   "file": "B1_07.wav"
+  },
+  {
+   "id": "B2_00",
+   "beat": "B2",
+   "text": "So why did history keep coming back to the same few kilometres of dust?",
+   "tts": "So why did history keep coming back to the same few kilometres of dust?",
+   "start": 78.606,
+   "dur": 4.735,
+   "star": false,
+   "file": "B2_00.wav"
+  },
+  {
+   "id": "B2_01",
+   "beat": "B2",
+   "text": "Rajiv Ahir's history of modern India answers in one short box, and it reads like a general's checklist.",
+   "tts": "Rajiv Ah-heer's history of modern India answers in one short box, and it reads like a general's checklist.",
+   "start": 83.661,
+   "dur": 7.705,
+   "star": false,
+   "file": "B2_01.wav"
+  },
+  {
+   "id": "B2_02",
+   "beat": "B2",
+   "text": "First, the route. Invaders from the north-west came through the Khyber Pass, and the road to Delhi ran straight past Panipat.",
+   "tts": "First, the route. Invaders from the north-west came through the Khyber Pass, and the road to Delhi ran straight past Panipat.",
+   "start": 91.686,
+   "dur": 7.844,
+   "star": false,
+   "file": "B2_02.wav"
+  },
+  {
+   "id": "B2_03",
+   "beat": "B2",
+   "text": "Second, the distance. It was close enough to be supplied from Delhi, but far enough away to keep the fighting outside its walls.",
+   "tts": "Second, the distance. It was close enough to be supplied from Delhi, but far enough away to keep the fighting outside its walls.",
+   "start": 99.849,
+   "dur": 7.643,
+   "star": false,
+   "file": "B2_03.wav"
+  },
+  {
+   "id": "B2_04",
+   "beat": "B2",
+   "text": "Third, the ground itself: flat and open, perfect for cavalry.",
+   "tts": "Third, the ground itself: flat and open, perfect for cavalry.",
+   "start": 107.812,
+   "dur": 4.136,
+   "star": false,
+   "file": "B2_04.wav"
+  },
+  {
+   "id": "B2_05",
+   "beat": "B2",
+   "text": "Fourth, it sat on Sher Shah Suri's great highway, the Grand Trunk Road.",
+   "tts": "Fourth, it sat on Sher Shah Suri's great highway, the Grand Trunk Road.",
+   "start": 112.268,
+   "dur": 4.636,
+   "star": false,
+   "file": "B2_05.wav"
+  },
+  {
+   "id": "B2_06",
+   "beat": "B2",
+   "text": "Fifth, a short monsoon, so armies could march and fight for more of the year.",
+   "tts": "Fifth, a short monsoon, so armies could march and fight for more of the year.",
+   "start": 117.225,
+   "dur": 4.757,
+   "star": false,
+   "file": "B2_06.wav"
+  },
+  {
+   "id": "B2_07",
+   "beat": "B2",
+   "text": "And sixth, local smiths who could forge and mend weapons for an army in the field.",
+   "tts": "And sixth, local smiths who could forge and mend weapons for an army in the field.",
+   "start": 122.302,
+   "dur": 5.443,
+   "star": false,
+   "file": "B2_07.wav"
+  },
+  {
+   "id": "B2_08",
+   "beat": "B2",
+   "text": "The Mughals knew danger came from the north-west. Their answer was to pay it to go away.",
+   "tts": "The Moo-guls knew danger came from the north-west. Their answer was to pay it to go away.",
+   "start": 128.315,
+   "dur": 5.801,
+   "star": true,
+   "file": "B2_08.wav"
+  },
+  {
+   "id": "B3_00",
+   "beat": "B3",
+   "text": "In 1739, Nadir Shah of Persia had already shown how weak that answer was, when he sacked Delhi and rode home with its treasures.",
+   "tts": "In seventeen 39, Nah-deerr Shah of Persia had already shown how weak that answer was, when he sacked Delhi and rode home with its treasures.",
+   "start": 135.566,
+   "dur": 9.38,
+   "star": false,
+   "file": "B3_00.wav"
+  },
+  {
+   "id": "B3_01",
+   "beat": "B3",
+   "text": "Riding in Nadir's army was a young Afghan officer named Ahmad Shah Abdali.",
+   "tts": "Riding in Nah-deerr's army was a young Afghan officer named Ahmad Shah Ub-daa-lee.",
+   "start": 145.265,
+   "dur": 5.955,
+   "star": false,
+   "file": "B3_01.wav"
+  },
+  {
+   "id": "B3_02",
+   "beat": "B3",
+   "text": "In 1747, Nadir Shah was murdered. Abdali saw himself as Nadir's heir, but he was not his named successor.",
+   "tts": "In seventeen 47, Nah-deerr Shah was murdered. Ub-daa-lee saw himself as Nah-deerr's heir, but he was not his named successor.",
+   "start": 151.54,
+   "dur": 8.552,
+   "star": false,
+   "file": "B3_02.wav"
+  },
+  {
+   "id": "B3_03",
+   "beat": "B3",
+   "text": "Instead, a council of Afghan chiefs raised him to power, a move many historians describe as a military coup rather than an election.",
+   "tts": "Instead, a council of Afghan chiefs raised him to power, a move many historians describe as a military coup rather than an election.",
+   "start": 160.412,
+   "dur": 9.156,
+   "star": false,
+   "file": "B3_03.wav"
+  },
+  {
+   "id": "B3_04",
+   "beat": "B3",
+   "text": "He founded the Durrani Empire. But a new kingdom needed money and loyal soldiers, and India had the money.",
+   "tts": "He founded the Durrahnee Empire. But a new kingdom needed money and loyal soldiers, and India had the money.",
+   "start": 169.888,
+   "dur": 7.175,
+   "star": false,
+   "file": "B3_04.wav"
+  },
+  {
+   "id": "B3_05",
+   "beat": "B3",
+   "text": "From 1748, Abdali crossed into India again and again.",
+   "tts": "From seventeen 48, Ub-daa-lee crossed into India again and again.",
+   "start": 177.383,
+   "dur": 4.596,
+   "star": false,
+   "file": "B3_05.wav"
+  },
+  {
+   "id": "B3_06",
+   "beat": "B3",
+   "text": "The Mughal court could not stop him. So in 1751 and 1752, it handed over Punjab to buy peace.",
+   "tts": "The Moo-gul court could not stop him. So in seventeen 51 and seventeen 52, it handed over Punjab to buy peace.",
+   "start": 182.299,
+   "dur": 8.481,
+   "star": false,
+   "file": "B3_06.wav"
+  },
+  {
+   "id": "B3_07",
+   "beat": "B3",
+   "text": "Paying the raider had become official policy.",
+   "tts": "Paying the raider had become official policy.",
+   "start": 191.099,
+   "dur": 3.089,
+   "star": false,
+   "file": "B3_07.wav"
+  },
+  {
+   "id": "B4_00",
+   "beat": "B4",
+   "text": "It bought five years.",
+   "tts": "It bought five years.",
+   "start": 195.058,
+   "dur": 1.503,
+   "star": false,
+   "file": "B4_00.wav"
+  },
+  {
+   "id": "B4_01",
+   "beat": "B4",
+   "text": "In 1757, Abdali marched on Delhi itself, and his army sacked the capital.",
+   "tts": "In seventeen 57, Ub-daa-lee marched on Delhi itself, and his army sacked the capital.",
+   "start": 196.881,
+   "dur": 6.062,
+   "star": false,
+   "file": "B4_01.wav"
+  },
+  {
+   "id": "B4_02",
+   "beat": "B4",
+   "text": "The emperor, Alamgir the Second, kept his throne, but only as Abdali's vassal.",
+   "tts": "The emperor, Aalam-geer the Second, kept his throne, but only as Ub-daa-lee's vassal.",
+   "start": 203.263,
+   "dur": 5.721,
+   "star": false,
+   "file": "B4_02.wav"
+  },
+  {
+   "id": "B4_03",
+   "beat": "B4",
+   "text": "Before leaving, Abdali placed his own man at the heart of the court: Najib-ud-Daula, a Rohilla Afghan chief.",
+   "tts": "Before leaving, Ub-daa-lee placed his own man at the heart of the court: Najeeb ood Dowla, a Ro-hill-uh Afghan chief.",
+   "start": 209.304,
+   "dur": 7.632,
+   "star": false,
+   "file": "B4_03.wav"
+  },
+  {
+   "id": "B4_04",
+   "beat": "B4",
+   "text": "Najib became Mir Bakhshi, head of the empire's military department, and Abdali's agent in Delhi.",
+   "tts": "Najeeb became Meer Bukshee, head of the empire's military department, and Ub-daa-lee's agent in Delhi.",
+   "start": 217.256,
+   "dur": 6.932,
+   "star": false,
+   "file": "B4_04.wav"
+  },
+  {
+   "id": "B4_05",
+   "beat": "B4",
+   "text": "His job was simple: keep the capital loyal to Abdali while the king went home.",
+   "tts": "His job was simple: keep the capital loyal to Ub-daa-lee while the king went home.",
+   "start": 224.507,
+   "dur": 5.138,
+   "star": false,
+   "file": "B4_05.wav"
+  },
+  {
+   "id": "B4_06",
+   "beat": "B4",
+   "text": "But the Marathas were on their way north — and they did not intend to share.",
+   "tts": "But the Ma-raa-thas were on their way north , and they did not intend to share.",
+   "start": 230.216,
+   "dur": 4.619,
+   "star": true,
+   "file": "B4_06.wav"
+  },
+  {
+   "id": "B5_00",
+   "beat": "B5",
+   "text": "The Marathas were the rising power of India. From their homeland around Pune, their armies had spread across the centre of the country, collecting tribute as they went.",
+   "tts": "The Ma-raa-thas were the rising power of India. From their homeland around Poo-nay, their armies had spread across the centre of the country, collecting tribute as they went.",
+   "start": 236.285,
+   "dur": 10.943,
+   "star": false,
+   "file": "B5_00.wav"
+  },
+  {
+   "id": "B5_01",
+   "beat": "B5",
+   "text": "Their general in the north was Raghunath Rao, the Peshwa's younger brother, only in his twenties.",
+   "tts": "Their general in the north was Raghunath Rao, the Pesh-wa's younger brother, only in his twenties.",
+   "start": 247.548,
+   "dur": 6.193,
+   "star": false,
+   "file": "B5_01.wav"
+  },
+  {
+   "id": "B5_02",
+   "beat": "B5",
+   "text": "In August 1757, his army reached Delhi. Najib held out for a few weeks, but on the sixth of September he left the city.",
+   "tts": "In August seventeen 57, his army reached Delhi. Najeeb held out for a few weeks, but on the sixth of September he left the city.",
+   "start": 254.061,
+   "dur": 8.94,
+   "star": false,
+   "file": "B5_02.wav"
+  },
+  {
+   "id": "B5_03",
+   "beat": "B5",
+   "text": "Raghunath Rao kept riding. In April 1758, he took the fort of Lahore, and Punjab, the land that Abdali had won, flew saffron banners.",
+   "tts": "Raghunath Rao kept riding. In April seventeen 58, he took the fort of Lahore, and Punjab, the land that Ub-daa-lee had won, flew saffron banners.",
+   "start": 263.321,
+   "dur": 10.402,
+   "star": false,
+   "file": "B5_03.wav"
+  },
+  {
+   "id": "B5_04",
+   "beat": "B5",
+   "text": "For Abdali, that was a challenge he could not ignore.",
+   "tts": "For Ub-daa-lee, that was a challenge he could not ignore.",
+   "start": 274.043,
+   "dur": 3.553,
+   "star": false,
+   "file": "B5_04.wav"
+  },
+  {
+   "id": "B5_05",
+   "beat": "B5",
+   "text": "So in 1759, he came back across the Indus, this time for revenge.",
+   "tts": "So in seventeen 59, he came back across the Indus, this time for revenge.",
+   "start": 277.916,
+   "dur": 5.398,
+   "star": false,
+   "file": "B5_05.wav"
+  },
+  {
+   "id": "B6_00",
+   "beat": "B6",
+   "text": "This war would be won with letters as much as with swords.",
+   "tts": "This war would be won with letters as much as with swords.",
+   "start": 284.184,
+   "dur": 3.668,
+   "star": false,
+   "file": "B6_00.wav"
+  },
+  {
+   "id": "B6_01",
+   "beat": "B6",
+   "text": "Najib-ud-Daula went to work on his own people, the Rohillas, Afghan chiefs settled east of Delhi, and brought them over to Abdali.",
+   "tts": "Najeeb ood Dowla went to work on his own people, the Ro-hill-uhs, Afghan chiefs settled east of Delhi, and brought them over to Ub-daa-lee.",
+   "start": 288.172,
+   "dur": 9.1,
+   "star": false,
+   "file": "B6_01.wav"
+  },
+  {
+   "id": "B6_02",
+   "beat": "B6",
+   "text": "The biggest prize was Shuja-ud-Daula, the young Nawab of Awadh, whose rich lands lay to the east.",
+   "tts": "The biggest prize was Shujah-ood-Dowla, the young Na-waab of Uh-wahd, whose rich lands lay to the east.",
+   "start": 297.591,
+   "dur": 6.644,
+   "star": false,
+   "file": "B6_02.wav"
+  },
+  {
+   "id": "B6_03",
+   "beat": "B6",
+   "text": "Both sides wanted him. Shuja weighed the offers, and in the end he joined the Afghans.",
+   "tts": "Both sides wanted him. Shoojah weighed the offers, and in the end he joined the Afghans.",
+   "start": 304.555,
+   "dur": 5.649,
+   "star": false,
+   "file": "B6_03.wav"
+  },
+  {
+   "id": "B6_04",
+   "beat": "B6",
+   "text": "From the south came the Maratha answer: a huge army under the Peshwa's cousin, Sadashivrao Bhau.",
+   "tts": "From the south came the Ma-raa-tha answer: a huge army under the Pesh-wa's cousin, Sadashiv Rao Bhau.",
+   "start": 310.524,
+   "dur": 6.925,
+   "star": false,
+   "file": "B6_04.wav"
+  },
+  {
+   "id": "B6_05",
+   "beat": "B6",
+   "text": "With him rode Vishwasrao, the Peshwa's son and heir, just eighteen years old.",
+   "tts": "With him rode Vishwas Rao, the Pesh-wa's son and heir, just eighteen years old.",
+   "start": 317.769,
+   "dur": 5.155,
+   "star": false,
+   "file": "B6_05.wav"
+  },
+  {
+   "id": "B6_06",
+   "beat": "B6",
+   "text": "For two months, the armies dug in and watched each other, while food ran short in the Maratha camp.",
+   "tts": "For two months, the armies dug in and watched each other, while food ran short in the Ma-raa-tha camp.",
+   "start": 323.244,
+   "dur": 6.213,
+   "star": false,
+   "file": "B6_06.wav"
+  },
+  {
+   "id": "B6_07",
+   "beat": "B6",
+   "text": "On 14 January 1761, the two armies finally met on that same field.",
+   "tts": "On the fourteenth of January seventeen 61, the two armies finally met on that same field.",
+   "start": 330.026,
+   "dur": 6.38,
+   "star": true,
+   "file": "B6_07.wav"
+  },
+  {
+   "id": "B7_00",
+   "beat": "B7",
+   "text": "The Maratha attack hit hard and made early progress, and for a time the battle hung in the balance.",
+   "tts": "The Ma-raa-tha attack hit hard and made early progress, and for a time the battle hung in the balance.",
+   "start": 337.856,
+   "dur": 7.004,
+   "star": false,
+   "file": "B7_00.wav"
+  },
+  {
+   "id": "B7_01",
+   "beat": "B7",
+   "text": "But the fighting dragged on into the afternoon, and that was when it turned.",
+   "tts": "But the fighting dragged on into the afternoon, and that was when it turned.",
+   "start": 345.18,
+   "dur": 4.524,
+   "star": false,
+   "file": "B7_01.wav"
+  },
+  {
+   "id": "B7_02",
+   "beat": "B7",
+   "text": "In that afternoon fighting, Vishwasrao was killed by a shot.",
+   "tts": "In that afternoon fighting, Vishwas Rao was killed by a shot.",
+   "start": 350.025,
+   "dur": 4.05,
+   "star": false,
+   "file": "B7_02.wav"
+  },
+  {
+   "id": "B7_03",
+   "beat": "B7",
+   "text": "Sadashivrao Bhau died on the field too, along with many of his commanders.",
+   "tts": "Sadashiv Rao Bhau died on the field too, along with many of his commanders.",
+   "start": 354.394,
+   "dur": 4.905,
+   "star": false,
+   "file": "B7_03.wav"
+  },
+  {
+   "id": "B7_04",
+   "beat": "B7",
+   "text": "By nightfall, the Maratha army had broken. Panipat was an Afghan victory.",
+   "tts": "By nightfall, the Ma-raa-tha army had broken. Panipat was an Afghan victory.",
+   "start": 359.619,
+   "dur": 5.652,
+   "star": false,
+   "file": "B7_04.wav"
+  },
+  {
+   "id": "B7_05",
+   "beat": "B7",
+   "text": "How many died? Historians still disagree. Estimates run into the tens of thousands, and the true number is still argued over.",
+   "tts": "How many died? Historians still disagree. Estimates run into the tens of thousands, and the true number is still argued over.",
+   "start": 365.591,
+   "dur": 8.266,
+   "star": false,
+   "file": "B7_05.wav"
+  },
+  {
+   "id": "B8_00",
+   "beat": "B8",
+   "text": "The defeat stunned the Maratha world, and their push into the north stopped for about a decade.",
+   "tts": "The defeat stunned the Ma-raa-tha world, and their push into the north stopped for about a decade.",
+   "start": 374.727,
+   "dur": 5.932,
+   "star": false,
+   "file": "B8_00.wav"
+  },
+  {
+   "id": "B8_01",
+   "beat": "B8",
+   "text": "But they were not finished. Under the young Peshwa Madhavrao, Maratha power revived.",
+   "tts": "But they were not finished. Under the young Pesh-wa Maadhav-rao, Ma-raa-tha power revived.",
+   "start": 380.979,
+   "dur": 5.815,
+   "star": false,
+   "file": "B8_01.wav"
+  },
+  {
+   "id": "B8_02",
+   "beat": "B8",
+   "text": "In 1771, ten years after Panipat, Mahadji Shinde led a Maratha army back into the north.",
+   "tts": "In seventeen 71, ten years after Panipat, Ma-haad-jee Shin-day led a Ma-raa-tha army back into the north.",
+   "start": 387.115,
+   "dur": 8.191,
+   "star": false,
+   "file": "B8_02.wav"
+  },
+  {
+   "id": "B8_03",
+   "beat": "B8",
+   "text": "In time, the Marathas became the strongest rival the East India Company faced in India.",
+   "tts": "In time, the Ma-raa-thas became the strongest rival the East India Company faced in India.",
+   "start": 395.625,
+   "dur": 6.557,
+   "star": false,
+   "file": "B8_03.wav"
+  },
+  {
+   "id": "B8_04",
+   "beat": "B8",
+   "text": "Abdali went home. He raided again, but his last major invasion came in 1766 and 1767, though some sources count one final attempt in 1769.",
+   "tts": "Ub-daa-lee went home. He raided again, but his last major invasion came in seventeen 66 and seventeen 67, though some sources count one final attempt in seventeen 69.",
+   "start": 402.503,
+   "dur": 13.524,
+   "star": false,
+   "file": "B8_04.wav"
+  },
+  {
+   "id": "B9_00",
+   "beat": "B9",
+   "text": "So who really won at Panipat?",
+   "tts": "So who really won at Panipat?",
+   "start": 416.897,
+   "dur": 2.104,
+   "star": false,
+   "file": "B9_00.wav"
+  },
+  {
+   "id": "B9_01",
+   "beat": "B9",
+   "text": "Abdali won the day, but he could not stay. The Marathas lost a generation of leaders. And the Mughals, whose empire both sides wanted, could only watch.",
+   "tts": "Ub-daa-lee won the day, but he could not stay. The Ma-raa-thas lost a generation of leaders. And the Moo-guls, whose empire both sides wanted, could only watch.",
+   "start": 419.321,
+   "dur": 10.519,
+   "star": false,
+   "file": "B9_01.wav"
+  },
+  {
+   "id": "B9_02",
+   "beat": "B9",
+   "text": "Far to the east, a trading company had already won its own battle, at Plassey in 1757. It was watching too.",
+   "tts": "Far to the east, a trading company had already won its own battle, at Plassee in seventeen 57. It was watching too.",
+   "start": 430.16,
+   "dur": 8.136,
+   "star": false,
+   "file": "B9_02.wav"
+  },
+  {
+   "id": "B9_03",
+   "beat": "B9",
+   "text": "That is the real lesson of the field: while India's great powers bled each other at Panipat, the outsider they ignored was getting stronger.",
+   "tts": "That is the real lesson of the field: while India's great powers bled each other at Panipat, the outsider they ignored was getting stronger.",
+   "start": 438.616,
+   "dur": 8.426,
+   "star": false,
+   "file": "B9_03.wav"
+  },
+  {
+   "id": "B9_04",
+   "beat": "B9",
+   "text": "While Indian powers fought at Panipat, the Mughal emperor was about to sign away Bengal.",
+   "tts": "While Indian powers fought at Panipat, the Moo-gul emperor was about to sign away Bengal.",
+   "start": 447.363,
+   "dur": 5.877,
+   "star": false,
+   "file": "B9_04.wav"
+  },
+  {
+   "id": "B9_05",
+   "beat": "B9",
+   "text": "Which Battle of Panipat changed India the most: 1526, 1556, or 1761? Tell us in the comments.",
+   "tts": "Which Battle of Panipat changed India the most: fifteen twenty-six, fifteen fifty-six, or seventeen 61? Tell us in the comments.",
+   "start": 453.56,
+   "dur": 9.206,
+   "star": false,
+   "file": "B9_05.wav"
+  }
+ ],
+ "total": 464.087
+}

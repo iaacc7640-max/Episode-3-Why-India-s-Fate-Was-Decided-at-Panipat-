@@ -1,0 +1,2 @@
+{"paper":"#E9DCC0","paperDark":"#D8C7A2","ink":"#2B2622","inkDeep":"#1C1815","companyRed":"#B8362E","mughalGreen":"#4F7A3A","marathaSaffron":"#D9822B","bengalTeal":"#3F7F7A","sea":"#5E8C8A","sky":"#CFE0D6","gold":"#C9A24A",
+ "_rules":"Outlines #1C1815 (darker than ink) so the darkest pixels read below 35. No blur, glow, haze. Grain <=4% timeline-driven. Vignette dark edges <=12%."}

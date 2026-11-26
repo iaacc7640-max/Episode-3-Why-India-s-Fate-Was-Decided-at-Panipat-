@@ -1,0 +1,8 @@
+renders/
+frames/
+*.mp4
+*.wav
+node_modules/
+.hyperframes/
+episodes/*/hf/assets/
+__pycache__/

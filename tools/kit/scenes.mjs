@@ -66,7 +66,7 @@ export function plain(o = {}) {
   const far = treeLine(H - 8, o.treeCol || '#6F7550', 34, 3, 52) + hills(H - 30, '#B6A87E', 30, 9).replace(/<path/, '<path opacity="0"');
   const mid = `${R(-200, H, 2400, 60, '#D6BE88')}${R(-200, H + 22, 2400, 10, '#CBAF77')}${R(-200, H + 44, 2400, 8, '#D0B57E')}`;
   const ground = `${R(-200, H + 60, 2400, 600, o.ground || '#BCA46A')}${R(-200, H + 60, 2400, 6, '#A89058')}${tufts(H + 70, 1080, 70, '#9C8A4E', 5)}`;
-  const fg = tufts(980, 1100, 26, '#857540', 8, 2.2);
+  const fg = tufts(990, 1100, 30, '#1F1B14', 8, 2.2);
   return `${sky(skyK, H, o.sun)}${layer(far, dx, 0.25, dur)}${layer(mid, dx, 0.5, dur)}${layer(ground, dx, 0.8, dur)}${o.armies || ''}${layer(fg, dx, 1.3, dur)}${o.dust === false ? '' : dust(o.dustN || 26, 11, H, 1060)}`;
 }
 export function mountains(o = {}) {
@@ -81,12 +81,12 @@ export function fortWalls(o = {}) {
   const wall = `${R(-200, top, 2400, 700, '#B5603F')}${merl}${[...Array(30)].map((_, i) => R(-200 + i * 80, top + 40 + (i % 2) * 60, 80, 2, '#8E4430')).join('')}`;
   const bast = (x) => `${P(`M${x - 110} ${top - 30} L${x - 110} 1100 L${x + 110} 1100 L${x + 110} ${top - 30} Z`, '#A4553A')}${P(`M${x - 120} ${top - 30} L${x + 120} ${top - 30} L${x + 120} ${top - 60} L${x - 120} ${top - 60} Z`, '#8E4430')}`;
   const gate = `${P(`M860 1100 L860 ${top + 120} C860 ${top + 20} 1060 ${top + 20} 1060 ${top + 120} L1060 1100 Z`, '#5A2E22')}${P(`M820 ${top - 20} L1100 ${top - 20} L1100 ${top + 10} L820 ${top + 10} Z`, '#8E4430')}`;
-  return `${sky(o.sky || 'day', top)}${layer(back + (o.smoke || ''), dx, 0.3, dur)}${layer(wall + bast(420) + bast(1500) + gate, dx, 0.6, dur)}${layer(`${R(-200, 980, 2400, 200, '#B89E6A')}${tufts(985, 1080, 20, '#8E7E48', 6)}`, dx, 1, dur)}`;
+  return `${sky(o.sky || 'day', top)}${layer(back + (o.smoke || ''), dx, 0.3, dur)}${layer(wall + bast(420) + bast(1500) + gate, dx, 0.6, dur)}${layer(`${R(-200, 980, 2400, 200, '#B89E6A')}${tufts(990, 1085, 24, '#1F1B14', 6, 1.6)}`, dx, 1, dur)}`;
 }
 export function durbar(o = {}) {
   const arches = [...Array(7)].map((_, i) => { const x = -60 + i * 320; return `${P(`M${x} 760 L${x} 330 C${x} 250 ${x + 40} 230 ${x + 70} 200 C${x + 100} 230 ${x + 140} 250 ${x + 140} 330 L${x + 140} 760 Z`, '#C7B48A')}${R(x + 150, 160, 40, 620, '#E8DCC0', `stroke="${OUT}" stroke-width="2"`)}`; }).join('');
   const wall = `${R(-200, 0, 2400, 800, '#E5D6B6')}${R(-200, 120, 2400, 24, '#C9A24A')}${arches}`;
-  const floor = `${R(-200, 760, 2400, 400, '#B9A47C')}${P('M140 1100 L380 790 L1540 790 L1780 1100 Z', '#8E3B2E')}${P('M200 1070 L410 810 L1510 810 L1720 1070 Z', 'none', 'stroke-width="6" stroke="#C9A24A"')}`;
+  const floor = `${R(-200, 760, 2400, 400, '#B9A47C')}${P('M140 1100 L380 790 L1540 790 L1780 1100 Z', '#8E3B2E', 'stroke="#1F1B14" stroke-width="7"')}${P('M200 1070 L410 810 L1510 810 L1720 1070 Z', 'none', 'stroke-width="6" stroke="#C9A24A"')}`;
   const tx = o.throneX || 1220;
   const throne = `<g transform="translate(${tx} 0)">${P('M-200 820 L200 820 L180 700 L-180 700 Z', '#C9A24A')}${P('M-170 700 L170 700 L170 640 L-170 640 Z', '#7E2F3A')}${P('M-150 640 C-150 600 -110 590 -90 600 L-90 640 Z', '#B8892E')}${P('M-6 380 L6 380 L6 640 L-6 640 Z', '#8E6A3A')}${P('M-230 400 C-180 250 180 250 230 400 Z', '#2F5D3A')}${[...Array(12)].map((_, i) => P(`M${-230 + i * 40} 400 L${-212 + i * 40} 428 L${-194 + i * 40} 400 Z`, '#C9A24A')).join('')}${P('M-8 262 L8 262 L4 236 L-4 236 Z', '#C9A24A')}</g>`;
   return `${wall}${floor}${throne}`;
@@ -94,7 +94,7 @@ export function durbar(o = {}) {
 export function tent(o = {}) {
   const c1 = o.c1 || '#E8DCC0', c2 = o.c2 || '#C9A24A';
   let stripes = ''; for (let x = -200; x < 2200; x += 120) stripes += P(`M${x} 0 L${x + 60} 0 L${x + 60} 820 L${x} 820 Z`, c2, 'stroke-width="0"');
-  return `${R(-200, 0, 2400, 820, c1)}${stripes}${P('M-200 0 L2200 0 L2200 90 C1500 160 500 160 -200 90 Z', shade(c2, -0.2))}${R(-200, 800, 2400, 400, '#9E5A3A')}${P('M100 1100 L300 860 L1620 860 L1820 1100 Z', '#7E3A2E')}${P('M170 1080 L330 880 L1590 880 L1750 1080 Z', 'none', 'stroke-width="5" stroke="#C9A24A"')}${o.lamp ? `<g transform="translate(${o.lamp} 160)">${P('M-2 0 L2 0 L2 80 L-2 80 Z', '#6A4A2E')}${P('M-30 80 L30 80 L20 130 L-20 130 Z', '#C9A24A')}<g ${A({ flick: { f: 7 } })}>${P('M-8 80 C-10 64 0 50 0 44 C4 56 12 64 8 80 Z', '#F2B440')}${P('M-8 80 C-6 66 -2 52 2 46 C6 58 10 66 8 80 Z', '#F2B440')}${P('M-8 80 C-12 62 -4 54 -2 42 C2 54 12 62 8 80 Z', '#F2B440')}</g></g>` : ''}`;
+  return `${R(-200, 0, 2400, 820, c1)}${stripes}${P('M-200 0 L2200 0 L2200 90 C1500 160 500 160 -200 90 Z', shade(c2, -0.2))}${R(-200, 800, 2400, 400, '#9E5A3A')}${P('M100 1100 L300 860 L1620 860 L1820 1100 Z', '#7E3A2E')}${P('M170 1080 L330 880 L1590 880 L1750 1080 Z', 'none', 'stroke-width="5" stroke="#C9A24A"')}${P('M100 1100 L300 860 L1620 860 L1820 1100', 'none', 'stroke-width="7" stroke="#1F1B14"')}${o.lamp ? `<g transform="translate(${o.lamp} 160)">${P('M-2 0 L2 0 L2 80 L-2 80 Z', '#6A4A2E')}${P('M-30 80 L30 80 L20 130 L-20 130 Z', '#C9A24A')}<g ${A({ flick: { f: 7 } })}>${P('M-8 80 C-10 64 0 50 0 44 C4 56 12 64 8 80 Z', '#F2B440')}${P('M-8 80 C-6 66 -2 52 2 46 C6 58 10 66 8 80 Z', '#F2B440')}${P('M-8 80 C-12 62 -4 54 -2 42 C2 54 12 62 8 80 Z', '#F2B440')}</g></g>` : ''}`;
 }
 export function campfire(x, y, s = 1) {
   const f = (k) => P(`M-30 0 C-34 -40 -10 -60 ${-4 + k} -${96 + k * 2} C${10 - k} -60 34 -40 30 0 Z`, '#E8932E') + P(`M-14 0 C-16 -24 -4 -36 ${k} -${56 - k} C${8 - k} -34 16 -22 14 0 Z`, '#F7CB5A');
@@ -105,7 +105,7 @@ export function camp(o = {}) {
   const tentS = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s})">${P('M-120 0 L0 -170 L120 0 Z', '#EDE3CF')}${P('M-120 0 L-60 -85 L-40 0 Z', c)}${P('M40 0 L60 -85 L120 0 Z', c)}${P('M-24 0 L0 -60 L24 0 Z', '#5A3A24')}${P('M-3 -170 L3 -170 L3 -240 L-3 -240 Z', '#5A3A24')}<g transform="translate(3 -238)"><g ${A({ sway: { a: 8, f: 0.5, p: x } })}>${P('M0 0 L56 10 L0 26 Z', c)}</g></g></g>`;
   const far = [...Array(9)].map((_, i) => tentS(-60 + i * 260, H + 10, 0.5, col)).join('');
   const mid = [...Array(5)].map((_, i) => tentS(120 + i * 430, H + 140, 0.9, col)).join('');
-  return `${sky(o.sky || 'dusk', H)}${layer(treeLine(H - 4, '#6F6A4C', 30, 13, 40) + R(-200, H, 2400, 600, '#B49A64') + far, dx, 0.3, dur)}${layer(mid + (o.props || ''), dx, 0.7, dur)}${layer(tufts(960, 1090, 24, '#857540', 3, 2), dx, 1.2, dur)}`;
+  return `${sky(o.sky || 'dusk', H)}${layer(treeLine(H - 4, '#6F6A4C', 30, 13, 40) + R(-200, H, 2400, 600, '#B49A64') + far, dx, 0.3, dur)}${layer(mid + (o.props || ''), dx, 0.7, dur)}${layer(tufts(975, 1090, 26, '#1F1B14', 3, 2), dx, 1.2, dur)}`;
 }
 export function river(o = {}) {
   const dur = o.dur || 8, dx = o.pan ?? -70, H = 520;
@@ -113,7 +113,7 @@ export function river(o = {}) {
   const waves = (y, n, col) => [...Array(n)].map((_, i) => `<g ${A({ drift: { x: i * (2120 / n), y: y + (i % 3) * 18, vx: -30, vy: 0, w: 2120, a: 3 } })}><path d="M-100 0 q20 -8 40 0 q20 8 40 0" fill="none" stroke="${col}" stroke-width="4" stroke-linecap="round"/></g>`).join('');
   const far = `${R(-200, H - 6, 2400, 40, '#B8A26C')}${treeLine(H - 4, '#727852', 30, 7, 34)}${lahore}`;
   const water = `${R(-200, H + 30, 2400, 520, '#5E8C8A')}${waves(H + 70, 18, '#9CC0BA')}`;
-  return `${sky(o.sky || 'day', H)}${layer(far, dx, 0.25, dur)}${layer(water, dx, 0.5, dur)}${o.riders || ''}${layer(`${R(-200, 900, 2400, 200, '#5E8C8A')}${waves(930, 14, '#B4D2CC')}${PN('M-200 1010 C400 990 1300 1000 2200 990 L2200 1200 L-200 1200 Z', '#B89E6A')}${tufts(1000, 1080, 20, '#8E7E48', 2, 2)}`, dx, 1.1, dur)}`;
+  return `${sky(o.sky || 'day', H)}${layer(far, dx, 0.25, dur)}${layer(water, dx, 0.5, dur)}${o.riders || ''}${layer(`${R(-200, 900, 2400, 200, '#5E8C8A')}${waves(930, 14, '#B4D2CC')}${PN('M-200 1010 C400 990 1300 1000 2200 990 L2200 1200 L-200 1200 Z', '#B89E6A')}${tufts(1010, 1090, 22, '#1F1B14', 2, 2)}`, dx, 1.1, dur)}`;
 }
 export function forge(o = {}) {
   const sparks = [...Array(16)].map((_, i) => `<g ${A({ drift: { x: 1040 + i * 9, y: 690 - i * 6, vx: 50 + i * 6, vy: -30 - i * 2, w: 260, a: 10, f: 3 } })}><rect x="960" y="0" width="7" height="3" fill="#F7CB5A"/></g>`).join('');
@@ -126,7 +126,7 @@ export function office(o = {}) {
 export function puneCourt(o = {}) {
   const pillars = [...Array(8)].map((_, i) => { const x = -100 + i * 290; return `${P(`M${x} 820 L${x} 200 L${x + 50} 200 L${x + 50} 820 Z`, '#8A5A34')}${P(`M${x - 20} 200 L${x + 70} 200 L${x + 60} 170 L${x - 10} 170 Z`, '#6A4224')}`; }).join('');
   const flag = `<g transform="translate(1500 120)">${P('M-3 0 L3 0 L3 620 L-3 620 Z', '#5A3A24')}<g ${A({ sway: { a: 6, f: 0.45 } })}>${P('M3 4 L190 30 L120 70 L190 110 L3 130 Z', '#D9822B')}</g></g>`;
-  return `${R(-200, 0, 2400, 820, '#E3C9A0')}${R(-200, 120, 2400, 30, '#8A5A34')}${pillars}${flag}${R(-200, 800, 2400, 400, '#A88A5E')}${P('M200 1100 L420 830 L1500 830 L1720 1100 Z', '#C7681C')}`;
+  return `${R(-200, 0, 2400, 820, '#E3C9A0')}${R(-200, 120, 2400, 30, '#8A5A34')}${pillars}${flag}${R(-200, 800, 2400, 400, '#A88A5E')}${P('M200 1100 L420 830 L1500 830 L1720 1100 Z', '#C7681C', 'stroke="#1F1B14" stroke-width="7"')}${[...Array(8)].map((_, i) => R(-100 + i * 290, 800, 50, 18, '#1F1B14')).join('')}`;
 }
 
 /* ============================================================ OBJECTS */

@@ -1,3 +1,54 @@
-{"_note":"Series anchor-map states. Each episode opens its first map beat on the previous episode's end state and saves its own end state here. Regions reference assets/series/mughals/regions.json ids; colours reference series-colours.json.",
-"ep02":{"label":"1739 · AFTER NADIR SHAH","fills":{"mughal1707":"Mughal","westOfIndus":"Persia"},"pins":[{"place":"Calcutta","color":"EastIndiaCompany","label":"COMPANY"}],"source":"Rebuilt in ep03 from the ep02 description in the run notes (ep02 files were not in this repo)."}
+{
+ "_note": "Series anchor-map states. Each episode opens its first map beat on the previous episode's end state and saves its own end state here. Regions reference assets/series/mughals/regions.json ids; colours reference series-colours.json.",
+ "ep02": {
+  "label": "1739 \u00b7 AFTER NADIR SHAH",
+  "fills": {
+   "mughal1707": "Mughal",
+   "westOfIndus": "Persia"
+  },
+  "pins": [
+   {
+    "place": "Calcutta",
+    "color": "EastIndiaCompany",
+    "label": "COMPANY"
+   }
+  ],
+  "source": "Rebuilt in ep03 from the ep02 description in the run notes (ep02 files were not in this repo)."
+ },
+ "ep03": {
+  "label": "1761 \u00b7 AFTER PANIPAT",
+  "fills": {
+   "persia": "Persia",
+   "westOfIndus": "Afghans",
+   "punjab": "Afghans",
+   "marathas1758": "Marathas",
+   "rajputana": "Rajputs",
+   "hyderabad": "Hyderabad",
+   "mughalCore": "Mughal",
+   "rohilkhand": "Afghans",
+   "awadh": "Awadh",
+   "bengal": "BengalNawabs"
+  },
+  "hatch": {
+   "bengal": "EastIndiaCompany"
+  },
+  "pins": [
+   {
+    "place": "Calcutta",
+    "color": "EastIndiaCompany",
+    "label": "COMPANY"
+   },
+   {
+    "place": "Plassey",
+    "color": "EastIndiaCompany",
+    "label": "PLASSEY 1757"
+   },
+   {
+    "place": "Panipat",
+    "color": "#B8362E",
+    "label": "PANIPAT 1761"
+   }
+  ],
+  "notes": "Punjab back under the Afghans (1761); Maratha northern push halted; Mughals reduced to the Delhi-Agra core; Company hatch over Bengal after Plassey (1757). Saved by ep03 (s70 end state)."
+ }
 }

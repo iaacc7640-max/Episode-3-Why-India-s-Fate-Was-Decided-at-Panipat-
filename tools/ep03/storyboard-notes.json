@@ -1,1 +1,372 @@
-{}
+{
+"s01": {
+"c": "\u2014",
+"m": "slow push over the layered plain at dawn, dust specks drift",
+"x": "\u2014"
+},
+"s02": {
+"c": "\u2014",
+"m": "anchor map (ep02 state) push; 1526/1556/1761 markers drop and pulse",
+"x": "1526 \u00b7 1556 \u00b7 1761, MAP SIMPLIFIED"
+},
+"s03": {
+"c": "Maratha cavalry \u00d7130 (walk)",
+"m": "saffron banners rise, army marches, parallax",
+"x": "chip PANIPAT \u00b7 1526 \u00b7 1556 \u00b7 1761"
+},
+"s04": {
+"c": "Afghan cavalry \u00d7130 (walk)",
+"m": "slate banners answer, army marches the other way",
+"x": "\u2014"
+},
+"s05": {
+"c": "\u2014",
+"m": "push on a helmet in the grass; no bodies",
+"x": "\u2014"
+},
+"s06": {
+"c": "drummer (drum)",
+"m": "nagara strikes, push",
+"x": "\u2014"
+},
+"s07": {
+"c": "\u2014",
+"m": "empty field, slow push; kinetic question",
+"x": "WHY THERE? / WHY THEN?"
+},
+"s08": {
+"c": "\u2014",
+"m": "map zoom to Panipat; Kabul\u2192Delhi road draws",
+"x": "chip; HARYANA (TODAY); pins"
+},
+"s09": {
+"c": "Babur on horse (reins\u2192point\u2192reins), Mughal cavalry, cannon",
+"m": "walk, mountain parallax, 0.25 s push",
+"x": "name card BABUR 1526"
+},
+"s10": {
+"c": "Ibrahim Lodi (gesture, chest); war elephants",
+"m": "elephants walk, push",
+"x": "name card IBRAHIM LODI"
+},
+"s11": {
+"c": "cannons, elephants turn",
+"m": "crisp cannon puffs, elephants flee",
+"x": "\u2014"
+},
+"s12": {
+"c": "archival",
+"m": "2.5D push in a paper frame; stamp",
+"x": "credit line; MUGHAL VICTORY"
+},
+"s13": {
+"c": "\u2014",
+"m": "counter 0\u219230",
+"x": "1526 \u2192 1556 \u00b7 30 YEARS LATER"
+},
+"s14": {
+"c": "Bairam Khan (point), Akbar (hold sword, react)",
+"m": "camp parallax, push",
+"x": "name cards AKBAR, BAIRAM KHAN"
+},
+"s15": {
+"c": "Hemu on war elephant (point\u2192slump); Mughal cavalry (gallop)",
+"m": "arrow streak, army breaks",
+"x": "name card HEMU"
+},
+"s16": {
+"c": "\u2014",
+"m": "cards drop, stamp",
+"x": "1526 \u00b7 1556 \u00b7 ? \u00b7 ONE FIELD"
+},
+"s17": {
+"c": "\u2014",
+"m": "plain push, kinetic type",
+"x": "chip; WHY PANIPAT?"
+},
+"s18": {
+"c": "\u2014",
+"m": "box card with six slots dropping",
+"x": "book box title (paraphrase)"
+},
+"s19": {
+"c": "\u2014",
+"m": "Khyber\u2192Delhi route draws with army icon",
+"x": "1 \u00b7 THE ROUTE"
+},
+"s20": {
+"c": "\u2014",
+"m": "Delhi\u2192Panipat supply cart route",
+"x": "2 \u00b7 DISTANCE; \u224897 KM"
+},
+"s21": {
+"c": "Mughal cavalry \u00d764 (gallop)",
+"m": "gallop across open ground",
+"x": "3 \u00b7 FLAT GROUND"
+},
+"s22": {
+"c": "\u2014",
+"m": "GT Road with kos minars dropping",
+"x": "4 \u00b7 GRAND TRUNK ROAD"
+},
+"s23": {
+"c": "\u2014",
+"m": "crisp rain streaks stop, sun appears",
+"x": "5 \u00b7 SHORT MONSOON"
+},
+"s24": {
+"c": "smith (hammer)",
+"m": "anvil strikes, crisp sparks",
+"x": "6 \u00b7 LOCAL SMITHS"
+},
+"s25": {
+"c": "\u2014",
+"m": "coins route Delhi\u2192Kabul (paying off the north-west)",
+"x": "NORTH-WEST \u00b7 sting"
+},
+"s26": {
+"c": "\u2014",
+"m": "Nadir's 1739 route Persia\u2192Delhi, Delhi pulses",
+"x": "chip; name card NADIR SHAH"
+},
+"s27": {
+"c": "Abdali on horse in Persian (teal) cavalry",
+"m": "walk, mountains",
+"x": "name card AHMAD SHAH ABDALI"
+},
+"s28": {
+"c": "Abdali (chest, gesture); Nadir's fallen cap (no body)",
+"m": "tent lamp flicker, push",
+"x": "1747 \u00b7 NADIR SHAH MURDERED"
+},
+"s29": {
+"c": "Abdali (react, chest) + 5 Afghan chiefs (fist, gesture, point)",
+"m": "council crowd, 0.25 s push",
+"x": "HISTORIANS DISAGREE trust tag"
+},
+"s30": {
+"c": "archival portrait",
+"m": "2.5D push in a paper frame",
+"x": "credit; FOUNDER OF THE DURRANI EMPIRE"
+},
+"s31": {
+"c": "\u2014",
+"m": "west of Indus wipes teal\u2192slate; raid arrows",
+"x": "AFGHANS; 1748 \u2192"
+},
+"s32": {
+"c": "\u2014",
+"m": "Punjab wipes to slate; stamp",
+"x": "PUNJAB HANDED OVER \u00b7 1751\u201352"
+},
+"s33": {
+"c": "Mughal official (offer), Afghan envoy (gesture)",
+"m": "chest of tribute slides across",
+"x": "OFFICIAL POLICY stamp"
+},
+"s34": {
+"c": "Afghan cavalry \u00d754 (gallop)",
+"m": "fort walls parallax, crisp smoke",
+"x": "chip DELHI \u00b7 1757; DELHI SACKED"
+},
+"s35": {
+"c": "Abdali (crop, point) foreground; Alamgir II small on throne (react)",
+"m": "hard-edged shadow slides over the throne",
+"x": "name card ALAMGIR II"
+},
+"s36": {
+"c": "Abdali (gesture, point); Najib walks in (holdHigh letter)",
+"m": "walk-in, push",
+"x": "name card NAJIB-UD-DAULA"
+},
+"s37": {
+"c": "Najib (hold letter)",
+"m": "split screen, kinetic type",
+"x": "MIR BAKHSHI definition"
+},
+"s38": {
+"c": "\u2014",
+"m": "route Delhi\u2192Kandahar",
+"x": "NAJIB IN CHARGE; ABDALI GOES HOME"
+},
+"s39": {
+"c": "Maratha cavalry \u00d7120 (walk)",
+"m": "banners rise; sting",
+"x": "\u2014"
+},
+"s40": {
+"c": "\u2014",
+"m": "region wipes: BY 1757 state",
+"x": "chip; BY 1757; region labels"
+},
+"s41": {
+"c": "Maratha cavalry; village official (offer)",
+"m": "march, parallax",
+"x": "COLLECTING TRIBUTE (CHAUTH)"
+},
+"s42": {
+"c": "Raghunath Rao on horse (reins\u2192point\u2192fist)",
+"m": "walk\u2192trot, parallax",
+"x": "name card RAGHUNATH RAO"
+},
+"s43": {
+"c": "\u2014",
+"m": "Pune\u2192Delhi route; Najib leaves Delhi",
+"x": "DELHI \u00b7 AUG 1757; NAJIB LEAVES \u00b7 6 SEP 1757"
+},
+"s44": {
+"c": "Raghunath Rao + Maratha cavalry crossing a river",
+"m": "waves drift, parallax, Lahore far",
+"x": "CROSSING INTO PUNJAB"
+},
+"s45": {
+"c": "\u2014",
+"m": "Punjab wipes slate\u2192saffron; stamp",
+"x": "LAHORE \u00b7 APRIL 1758; SAFFRON IN PUNJAB"
+},
+"s46": {
+"c": "Abdali (holdHigh letter, fist, crop)",
+"m": "0.25 s push",
+"x": "\u2014"
+},
+"s47": {
+"c": "\u2014",
+"m": "Afghan arrow crosses the Indus",
+"x": "1759"
+},
+"s48": {
+"c": "\u2014",
+"m": "two sealed letters drop, quill moves",
+"x": "chip NORTH INDIA \u00b7 1760"
+},
+"s49": {
+"c": "Najib (hold, offer, gesture) + 3 Rohilla chiefs",
+"m": "camp parallax",
+"x": "THE ROHILLAS JOIN ABDALI"
+},
+"s50": {
+"c": "\u2014",
+"m": "Rohilkhand fills slate; Awadh pulses",
+"x": "ROHILLAS; AWADH; RICH LANDS"
+},
+"s51": {
+"c": "Shuja-ud-Daula (weigh two letters \u2192 keeps slate)",
+"m": "seesaw, saffron letter drops",
+"x": "name card; JOINS THE AFGHANS"
+},
+"s52": {
+"c": "Bhau on horse (point) + Maratha cavalry \u00d7110",
+"m": "march, nagara",
+"x": "name card SADASHIVRAO BHAU"
+},
+"s53": {
+"c": "Bhau (gesture), Vishwasrao (chest, hold sword)",
+"m": "camp at dusk, campfire flicker",
+"x": "name card VISHWASRAO"
+},
+"s54": {
+"c": "\u2014",
+"m": "empty grain sacks, counter",
+"x": "NOV 1760 \u2192 JAN 1761 \u00b7 2 MONTHS"
+},
+"s55": {
+"c": "\u2014",
+"m": "armies converge on Panipat; marker drops; sting",
+"x": "14 JAN 1761"
+},
+"s56": {
+"c": "Maratha cavalry (gallop) vs Afghan cavalry (trot); cannons",
+"m": "tragedy grade; lines close",
+"x": "chip; MORNING"
+},
+"s57": {
+"c": "\u2014",
+"m": "sun arc, battle lines shift (diagram)",
+"x": "AFTERNOON: THE BATTLE TURNS"
+},
+"s58": {
+"c": "Vishwasrao's pagadi with pearl in the grass (no body)",
+"m": "tragedy grade, slow push",
+"x": "VISHWASRAO KILLED\u2026"
+},
+"s59": {
+"c": "falling saffron banner (silhouette)",
+"m": "tragedy grade, slow push",
+"x": "\u2014"
+},
+"s60": {
+"c": "Afghan cavalry on the ridge (stand), slate banners rise",
+"m": "tragedy grade",
+"x": "AFGHAN VICTORY stamp"
+},
+"s61": {
+"c": "helmet in the grass, pulsing marker",
+"m": "tragedy grade",
+"x": "HOW MANY DIED? \u00b7 TENS OF THOUSANDS \u00b7 ESTIMATE \u00b7 HISTORIANS DISAGREE"
+},
+"s62": {
+"c": "\u2014",
+"m": "Punjab back to slate; halted arrow",
+"x": "chip; HALTED \u2248 10 YEARS; 1761"
+},
+"s63": {
+"c": "Peshwa Madhavrao (fist, point), courtier (gesture)",
+"m": "Pune court, flag sway",
+"x": "name card PESHWA MADHAVRAO"
+},
+"s64": {
+"c": "Mahadji Shinde on horse (gallop, point) + Maratha cavalry",
+"m": "gallop, parallax",
+"x": "name card MAHADJI SHINDE; 1771"
+},
+"s65": {
+"c": "Mahadji (fist) vs Company soldier (gesture) \u2014 only red coats",
+"m": "split screen",
+"x": "STRONGEST RIVAL stamp"
+},
+"s66": {
+"c": "Abdali rides home (walk)",
+"m": "mountains at dusk",
+"x": "ABDALI GOES HOME"
+},
+"s67": {
+"c": "\u2014",
+"m": "invasion timeline dots drop",
+"x": "BOOK'S COUNT; 1766\u201367; 1769?; SOURCES DIFFER"
+},
+"s68": {
+"c": "\u2014",
+"m": "plain at dusk, kinetic type",
+"x": "chip; WHO REALLY WON?"
+},
+"s69": {
+"c": "Abdali riding home | fallen banner + helmet | emperor watching",
+"m": "triptych panels slide up",
+"x": "ABDALI: WENT HOME \u00b7 MARATHAS: BLED \u00b7 MUGHALS: WATCHED"
+},
+"s70": {
+"c": "\u2014",
+"m": "Plassey + Company pins; Bengal hatched; zoom east",
+"x": "PLASSEY \u00b7 23 JUNE 1757; THE EAST INDIA COMPANY"
+},
+"s71": {
+"c": "Company merchant (hold, gesture), Company soldier",
+"m": "ships drift past the window",
+"x": "CALCUTTA \u00b7 1761"
+},
+"s72": {
+"c": "Mughal emperor on throne; Company merchant (offer quill); scroll",
+"m": "push (Ep 4 tease)",
+"x": "NEXT: FROM EMPEROR TO PENSIONER"
+},
+"s73": {
+"c": "\u2014",
+"m": "question card, years drop",
+"x": "WHICH BATTLE\u2026? 1526 \u00b7 1556 \u00b7 1761"
+},
+"s74": {
+"c": "\u2014",
+"m": "end card; bottom-right kept clear",
+"x": "CLEARCUT HISTORY \u00b7 PREVIOUS / NEXT"
+}
+}
